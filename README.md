@@ -1,10 +1,8 @@
 # User Data Insights & Analytics
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.8+-blue.svg" alt="Python">
-  <img src="https://img.shields.io/badge/Library-Pandas-blueviolet.svg" alt="Pandas">
-  <img src="https://img.shields.io/badge/Library-Seaborn-orange.svg" alt="Seaborn">
-</p>
+
+  <img src="https://img.shields.io/badge/Python-3.8+-blue.svg" alt="Python"> <img src="https://img.shields.io/badge/Library-Pandas-blueviolet.svg" alt="Pandas"> <img src="https://img.shields.io/badge/Library-Seaborn-orange.svg" alt="Seaborn">
+
 
 A comprehensive data analysis pipeline that extracts, cleans, and visualizes user demographics from the **DummyJSON API**. This tool provides deep insights into user distributions, geographic trends, and physical correlations.
 
