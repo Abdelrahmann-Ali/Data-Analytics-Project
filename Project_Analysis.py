@@ -155,7 +155,7 @@ def analyze_users():
 
     # Plot 4: Age vs Height (Scatterplot)
     plt.figure(figsize=(8, 6))
-    sns.scatterplot(data=df, x='age', y='height', hue='gender', style='gender')
+    sns.scatterplot(data=df, x='age', y='height', hue='gender')
     plt.title('Age vs Height')
     save_path = 'plots/4_age_vs_height.png'
     plt.savefig(save_path)
@@ -163,7 +163,7 @@ def analyze_users():
 
     # Plot 5: Age vs Weight (Scatterplot)
     plt.figure(figsize=(8, 6))
-    sns.scatterplot(data=df, x='age', y='weight', hue='gender', style='gender')
+    sns.scatterplot(data=df, x='age', y='weight', hue='gender')
     plt.title('Age vs Weight')
     save_path = 'plots/5_age_vs_weight.png'
     plt.savefig(save_path)
@@ -181,10 +181,7 @@ def analyze_users():
     print("Opening interactive plots...")
     plt.show()
 
-    # 6. Terminal Visualizations (plotext) - DISABLED as per user request
-    # print("\n--- 6. Terminal Visualizations ---")
-    # import plotext as plt_term
-    # ... (code removed/commented)
+    
 
     print("\n--- Analysis Script Complete ---")
 
